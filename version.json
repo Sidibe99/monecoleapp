@@ -1,10 +1,10 @@
 {
-  "version": "v745",
-  "date": "2026-11-27",
-  "note": "Ajouter une matière en cours de trimestre (par exemple Grammaire dans Français) ne bloque plus les bulletins déjà publiés : ils restent visibles et imprimables, et Français garde son vrai coefficient. Sur téléphone, le classement d’une classe montre la moyenne et la situation de chaque élève. Un reçu retrouvé avec la loupe s’ouvre directement, prêt à réimprimer ou à envoyer. L’aperçu d’un document à imprimer montre toute la page, sans colonne ni mot coupé. En anglais, l’écran écrit « Class: », 13.21 et 100%. Le Journal est plus lisible, et un élève restauré depuis la corbeille revient avec ses paiements, ses présences et le lien avec son parent.",
-  "label": "Les bulletins publiés toujours imprimables",
-  "label_ar": "الكشوف المنشورة قابلة للطباعة دائمًا",
-  "scope": "client",
+  "version": "v749",
+  "date": "2026-11-28",
+  "note": "Une matière principale reçoit une seule note : on ne crée plus de composante dans la page Matières. Dans l’emploi du temps, un cours de Français peut porter la partie étudiée (par exemple Grammaire) : la case affiche « Grammaire », et la note reste celle de Français. Les anciennes composantes sont converties : leurs cours passent à la matière principale et gardent leur nom comme partie de la matière. À la création du compte administrateur, un bouton affiche les mots de passe tapés. Les bulletins imprimés ensemble ne prennent que les trimestres prêts pour chaque élève. Un professeur supprimé du Personnel quitte aussi les affectations des matières : la classe ne garde plus un professeur fantôme, et le professeur de la matière est de nouveau proposé dans l’emploi du temps. Après la suppression d’un professeur, « Annuler » le fait revenir avec ses classes (avant, la restauration échouait).",
+  "label": "La partie de la matière dans l’emploi du temps",
+  "label_ar": "جزء المادة في جدول الحصص",
+  "scope": "client+supabase",
   "client_visible": true,
-  "updated_at": "2026-11-27T15:00:00.000Z"
+  "updated_at": "2026-11-28T15:00:00.000Z"
 }
