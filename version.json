@@ -1,10 +1,10 @@
 {
-  "version": "v750",
-  "date": "2026-11-28",
-  "note": "Un montant tapé avec des points ou des espaces (« 150.000 », « 150 000 ») est bien lu 150 000, à la caisse, chez le parent, dans les dépenses, la trésorerie, les salaires et les frais. Les numéros de reçu et les matricules viennent de la base : plus de numéro en double au-delà de 1 000 reçus ou après une clôture. Un versement de plusieurs mois s’enregistre en entier ou pas du tout. Une matière à coefficient 0 n’est plus comptée, au bulletin comme chez le parent. Une inscription faite sans réseau prend un autre matricule si le sien a été donné entre-temps. La direction est prévenue quand un appel fait sans réseau arrive longtemps après le cours. Le proviseur peut renouveler l’abonnement. La messagerie ne redescend plus toute seule, et un message d’incident n’est plus envoyé deux fois aux parents. Sur iPhone, la page ne glisse plus. L’export par année commence en septembre.",
-  "label": "Des montants et des reçus toujours justes",
-  "label_ar": "مبالغ وإيصالات صحيحة دائمًا",
+  "version": "v759",
+  "date": "2026-11-30",
+  "note": "Un justificatif joint à chaque dépense, la liste des relances avec la date du dernier contact partagée par une famille, la copie des affectations d’une classe à une autre, les notes collées depuis un tableur, et l’appel en cours gardé sur l’appareil.",
+  "label": "Justificatifs, relances par famille, notes collées",
+  "label_ar": "المستندات والتذكير حسب الأسرة ولصق الدرجات",
   "scope": "client+supabase",
   "client_visible": true,
-  "updated_at": "2026-11-28T15:00:00.000Z"
+  "updated_at": "2026-11-30T21:30:00.000Z"
 }

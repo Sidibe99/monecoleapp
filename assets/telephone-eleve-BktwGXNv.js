@@ -1,0 +1,1 @@
+const n=["telephone","tel_pere","tel_mere"];function o(t){const e=String(t!=null?t:"").normalize("NFKC").trim().replace(/[٠-٩]/g,r=>String(r.charCodeAt(0)-1632)).replace(/[۰-۹]/g,r=>String(r.charCodeAt(0)-1776)).replace(/[\s().-]/g,"");return/^\+?[0-9]{6,15}$/.test(e)?e:""}const c=t=>![...n,"tel_tuteur","urgence_tel"].some(e=>o(t==null?void 0:t[e]));export{n as c,o as n,c as s};
