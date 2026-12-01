@@ -1,10 +1,10 @@
 {
-  "version": "v764",
+  "version": "v765",
   "date": "2026-12-01",
-  "note": "Remise des coupons parents (par année, annulable), modèles de messages aux parents, corrections d'import à l'écran, « Préparer un exercice » depuis le cahier de textes.",
-  "label": "Coupons des parents et modèles de messages",
-  "label_ar": "قسائم الأولياء ونماذج الرسائل",
-  "scope": "client+supabase",
+  "note": "L'aide répond aux questions des nouveautés (écoute dans sa langue, données sur un téléphone partagé, remise des coupons) et le guide d'utilisation est mis à jour.",
+  "label": "Aide et guide à jour",
+  "label_ar": "المساعدة والدليل محدَّثان",
+  "scope": "client",
   "client_visible": true,
   "updated_at": "2026-12-01T12:00:00.000Z"
 }
