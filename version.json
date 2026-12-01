@@ -1,10 +1,10 @@
 {
-  "version": "v762",
+  "version": "v764",
   "date": "2026-12-01",
-  "note": "Nouveau professeur : chaque matière choisie a son cadre, la question nomme la matière (« Dans quelles classes enseigne-t-il… ? ») et « + Ajouter une autre matière » vient en dessous.",
-  "label": "Matières du professeur plus claires",
-  "label_ar": "مواد الأستاذ أوضح",
-  "scope": "client",
+  "note": "Remise des coupons parents (par année, annulable), modèles de messages aux parents, corrections d'import à l'écran, « Préparer un exercice » depuis le cahier de textes.",
+  "label": "Coupons des parents et modèles de messages",
+  "label_ar": "قسائم الأولياء ونماذج الرسائل",
+  "scope": "client+supabase",
   "client_visible": true,
   "updated_at": "2026-12-01T12:00:00.000Z"
 }
