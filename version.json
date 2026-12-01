@@ -1,10 +1,10 @@
 {
-  "version": "v759",
-  "date": "2026-11-30",
-  "note": "Un justificatif joint à chaque dépense, la liste des relances avec la date du dernier contact partagée par une famille, la copie des affectations d’une classe à une autre, les notes collées depuis un tableur, et l’appel en cours gardé sur l’appareil.",
-  "label": "Justificatifs, relances par famille, notes collées",
-  "label_ar": "المستندات والتذكير حسب الأسرة ولصق الدرجات",
-  "scope": "client+supabase",
+  "version": "v761",
+  "date": "2026-12-01",
+  "note": "Discipline et Autorisations : l’élève se cherche par nom ou matricule ; la saisie des notes retrouve sa matière et sa période ; les fiches à imprimer montrent d’abord vos modèles ; sur téléphone, la fiche de l’élève montre l’essentiel puis des rubriques repliées.",
+  "label": "Élève cherché, notes retenues, fiche simplifiée",
+  "label_ar": "بحث عن التلميذ وحفظ الدرجات وبطاقة مبسطة",
+  "scope": "client",
   "client_visible": true,
-  "updated_at": "2026-11-30T21:30:00.000Z"
+  "updated_at": "2026-12-01T12:00:00.000Z"
 }
