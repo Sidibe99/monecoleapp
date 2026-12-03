@@ -1,10 +1,10 @@
 {
-  "version": "v765",
-  "date": "2026-12-01",
-  "note": "L'aide répond aux questions des nouveautés (écoute dans sa langue, données sur un téléphone partagé, remise des coupons) et le guide d'utilisation est mis à jour.",
-  "label": "Aide et guide à jour",
-  "label_ar": "المساعدة والدليل محدَّثان",
+  "version": "v766",
+  "date": "2026-12-03",
+  "note": "Réimporter une liste complétée ne crée plus de doublon : les élèves déjà inscrits sont reconnus, leurs fiches reçoivent seulement les informations qui manquaient, et les nouveaux élèves sont inscrits.",
+  "label": "Fiches complétées à l’import",
+  "label_ar": "إكمال البطاقات عند الاستيراد",
   "scope": "client",
   "client_visible": true,
-  "updated_at": "2026-12-01T12:00:00.000Z"
+  "updated_at": "2026-12-03T12:00:00.000Z"
 }
