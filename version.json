@@ -1,9 +1,9 @@
 {
-  "version": "v771",
+  "version": "v772",
   "date": "2026-12-06",
-  "note": "Dans l’emploi du temps, les onglets occupent toute la largeur et les boutons d’impression restent alignés. « Ajouter un cours » propose aussi le professeur qui enseigne déjà la matière dans une autre classe, et le bilan de l’import est plus précis.",
-  "label": "Emploi du temps : onglets élargis",
-  "label_ar": "جدول الحصص: تبويبات أوسع",
+  "note": "La liste d’élèves sortie d’un autre logiciel s’importe telle quelle : un titre au-dessus du tableau ne gêne plus, le nom et le prénom écrits dans une seule colonne sont séparés, et le numéro de téléphone répété sur toutes les lignes n’est pas importé.",
+  "label": "Listes d’un autre logiciel acceptées",
+  "label_ar": "قبول قوائم البرامج الأخرى",
   "scope": "client",
   "client_visible": true,
   "updated_at": "2026-12-06T12:00:00.000Z"
