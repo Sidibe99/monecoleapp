@@ -1,10 +1,10 @@
 {
-  "version": "v766",
-  "date": "2026-12-03",
-  "note": "Réimporter une liste complétée ne crée plus de doublon : les élèves déjà inscrits sont reconnus, leurs fiches reçoivent seulement les informations qui manquaient, et les nouveaux élèves sont inscrits.",
-  "label": "Fiches complétées à l’import",
-  "label_ar": "إكمال البطاقات عند الاستيراد",
+  "version": "v770",
+  "date": "2026-12-06",
+  "note": "L’emploi du temps est mieux rangé : la classe et l’enseignant côte à côte, une seule rangée de boutons. Dans « Ajouter un cours », le professeur de la matière se remplit tout seul quand sa fiche cite cette matière. « Heures par matière », la page Matières et le bilan de l’import se lisent mieux.",
+  "label": "Emploi du temps : en-tête rangé",
+  "label_ar": "جدول الحصص: ترويسة مرتبة",
   "scope": "client",
   "client_visible": true,
-  "updated_at": "2026-12-03T12:00:00.000Z"
+  "updated_at": "2026-12-06T12:00:00.000Z"
 }
