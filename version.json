@@ -1,9 +1,9 @@
 {
-  "version": "v770",
+  "version": "v771",
   "date": "2026-12-06",
-  "note": "L’emploi du temps est mieux rangé : la classe et l’enseignant côte à côte, une seule rangée de boutons. Dans « Ajouter un cours », le professeur de la matière se remplit tout seul quand sa fiche cite cette matière. « Heures par matière », la page Matières et le bilan de l’import se lisent mieux.",
-  "label": "Emploi du temps : en-tête rangé",
-  "label_ar": "جدول الحصص: ترويسة مرتبة",
+  "note": "Dans l’emploi du temps, les onglets occupent toute la largeur et les boutons d’impression restent alignés. « Ajouter un cours » propose aussi le professeur qui enseigne déjà la matière dans une autre classe, et le bilan de l’import est plus précis.",
+  "label": "Emploi du temps : onglets élargis",
+  "label_ar": "جدول الحصص: تبويبات أوسع",
   "scope": "client",
   "client_visible": true,
   "updated_at": "2026-12-06T12:00:00.000Z"
