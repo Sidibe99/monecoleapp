@@ -1,10 +1,10 @@
 {
-  "version": "v773",
+  "version": "v774",
   "date": "2026-12-19",
-  "note": "Personnel : chaque matière sur sa ligne avec ses classes, une seule liste de matières dans la fiche, et le menu « ••• » ne passe plus sous les autres cartes. Matières : on choisit qui enseigne, puis dans quelles classes. Le bouton « Supprimer » d’un cours se voit en entier.",
-  "label": "Personnel et matières plus clairs",
-  "label_ar": "الموظفون والمواد أوضح",
-  "scope": "client",
+  "note": "La direction d’un cycle peut changer les classes d’un professeur qui enseigne aussi dans un autre cycle, sans toucher à ses autres matières.",
+  "label": "Professeurs de deux cycles",
+  "label_ar": "أساتذة بين مرحلتين",
+  "scope": "client+supabase",
   "client_visible": true,
-  "updated_at": "2026-12-19T12:00:00.000Z"
+  "updated_at": "2026-12-19T18:00:00.000Z"
 }
