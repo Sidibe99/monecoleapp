@@ -1,10 +1,10 @@
 {
-  "version": "v774",
+  "version": "v775",
   "date": "2026-12-19",
-  "note": "La direction d’un cycle peut changer les classes d’un professeur qui enseigne aussi dans un autre cycle, sans toucher à ses autres matières.",
-  "label": "Professeurs de deux cycles",
-  "label_ar": "أساتذة بين مرحلتين",
-  "scope": "client+supabase",
+  "note": "Emploi du temps : la direction d’un cycle est prévenue quand l’enseignant choisi a déjà une séance à la même heure dans un autre cycle.",
+  "label": "Enseignant déjà pris ailleurs",
+  "label_ar": "أستاذ مشغول في مرحلة أخرى",
+  "scope": "client",
   "client_visible": true,
-  "updated_at": "2026-12-19T18:00:00.000Z"
+  "updated_at": "2026-12-19T20:00:00.000Z"
 }
