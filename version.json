@@ -1,10 +1,10 @@
 {
-  "version": "v772",
-  "date": "2026-12-06",
-  "note": "La liste d’élèves sortie d’un autre logiciel s’importe telle quelle : un titre au-dessus du tableau ne gêne plus, le nom et le prénom écrits dans une seule colonne sont séparés, et le numéro de téléphone répété sur toutes les lignes n’est pas importé.",
-  "label": "Listes d’un autre logiciel acceptées",
-  "label_ar": "قبول قوائم البرامج الأخرى",
+  "version": "v773",
+  "date": "2026-12-19",
+  "note": "Personnel : chaque matière sur sa ligne avec ses classes, une seule liste de matières dans la fiche, et le menu « ••• » ne passe plus sous les autres cartes. Matières : on choisit qui enseigne, puis dans quelles classes. Le bouton « Supprimer » d’un cours se voit en entier.",
+  "label": "Personnel et matières plus clairs",
+  "label_ar": "الموظفون والمواد أوضح",
   "scope": "client",
   "client_visible": true,
-  "updated_at": "2026-12-06T12:00:00.000Z"
+  "updated_at": "2026-12-19T12:00:00.000Z"
 }
