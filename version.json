@@ -1,10 +1,10 @@
 {
-  "version": "v778",
+  "version": "v779",
   "date": "2026-12-20",
-  "note": "Le bouton « Nettoyer et relancer » n’apparaît plus pendant un démarrage normal ; sur téléphone, les menus d’export du tableau de bord et des paiements tiennent dans l’écran.",
-  "label": "Démarrage et exports sur téléphone",
-  "label_ar": "بدء التشغيل والتصدير على الهاتف",
+  "note": "Personnel : la liste en trois groupes, une recherche par nom, téléphone, matière ou classe, et une fiche plus courte ; Matières : chaque matière une seule fois et « Affecter un enseignant » en un clic ; sur téléphone, le choix de l’export des paiements est lisible en entier.",
+  "label": "Personnel et Matières plus clairs",
+  "label_ar": "الطاقم والمواد بشكل أوضح",
   "scope": "client",
   "client_visible": true,
-  "updated_at": "2026-12-20T14:00:00.000Z"
+  "updated_at": "2026-12-20T22:00:00.000Z"
 }

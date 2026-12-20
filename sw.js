@@ -1,6 +1,6 @@
-const CACHE_NAME = "monecole-vite-v778";
+const CACHE_NAME = "monecole-vite-v779";
 // Remplacé uniquement dans dist/sw.js, après génération de tous les bundles.
-const MANIFEST_SHA256 = "736b2e6986bfe8cd8466775cb5059d57d97443daa15ee5126a1cbb1d9716e277";
+const MANIFEST_SHA256 = "f06e4cdbc6f0b2427146b6b2b7b6fbae9ed9611a567557367a8275093dc4f02c";
 const CACHE_STORAGE_NAME = `${CACHE_NAME}-${MANIFEST_SHA256.slice(0, 16)}`;
 const OFFLINE_MANIFEST_URL = "/offline-manifest.json";
 const TRUSTED_RUNTIME_HOSTS = new Set(["cdnjs.cloudflare.com"]);
