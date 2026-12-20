@@ -1,10 +1,10 @@
 {
-  "version": "v777",
-  "date": "2026-12-19",
-  "note": "Attestations, convocations, rapports et fiches à imprimer sortent dans la langue des documents de l’école, même si l’écran est en anglais ou en arabe ; un document en arabe se lit de droite à gauche.",
-  "label": "Documents dans la langue de l’école",
-  "label_ar": "الوثائق بلغة المدرسة",
+  "version": "v778",
+  "date": "2026-12-20",
+  "note": "Le bouton « Nettoyer et relancer » n’apparaît plus pendant un démarrage normal ; sur téléphone, les menus d’export du tableau de bord et des paiements tiennent dans l’écran.",
+  "label": "Démarrage et exports sur téléphone",
+  "label_ar": "بدء التشغيل والتصدير على الهاتف",
   "scope": "client",
   "client_visible": true,
-  "updated_at": "2026-12-19T20:00:00.000Z"
+  "updated_at": "2026-12-20T14:00:00.000Z"
 }

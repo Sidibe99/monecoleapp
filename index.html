@@ -27,37 +27,37 @@
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Sora:wght@600;700;800&family=Tajawal:wght@400;500;600;700;800;900&display=swap" /></noscript>
     <title>MonEcole — Gestion scolaire</title>
     <script>
-      window.__ME_BOOT_ERROR__ = function(message) {
-        try {
-          var existing = document.getElementById("me-boot-error");
-          if (existing) existing.remove();
-          var box = document.createElement("div");
-          box.id = "me-boot-error";
-          box.setAttribute("role", "alert");
-          box.style.cssText = "position:fixed;left:16px;right:16px;bottom:16px;z-index:99999;background:#fff1f2;border:1px solid #fecaca;color:#991b1b;border-radius:12px;padding:12px 14px;font-family:Arial,sans-serif;font-size:12px;line-height:1.45;box-shadow:0 12px 40px rgba(0,0,0,.18);white-space:pre-wrap";
-          box.textContent = "Erreur de démarrage MonEcole :\n" + message;
-          document.body.appendChild(box);
-        } catch (error) {}
-      };
-      window.addEventListener("error", function(event) {
-        window.__ME_BOOT_ERROR__((event.message || "Erreur inconnue") + "\n" + (event.filename || "") + ":" + (event.lineno || ""));
-      });
-      window.addEventListener("unhandledrejection", function(event) {
-        var reason = event.reason;
-        window.__ME_BOOT_ERROR__((reason && (reason.stack || reason.message)) || String(reason || "Promesse rejetée"));
-      });
-      window.addEventListener("load", function() {
-        setTimeout(function() {
-          var root = document.getElementById("root");
-          if (root && root.textContent && root.textContent.indexOf("Chargement de MonEcole") !== -1) {
-            window.__ME_BOOT_ERROR__("Le fichier de l'application ne s'est pas lancé. Ouvrez la page de nettoyage puis relancez MonEcole.");
+      (function() {
+        // v778 — l’écran de chargement ne propose de nettoyer que si le programme
+        // ne s’ouvre pas. React remplace cet écran à l’ouverture : ensuite, plus rien.
+        function proposerRelance(titre, echec) {
+          var aide = document.getElementById("me-boot-recovery");
+          if (!aide) {
+            if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function() { proposerRelance(titre, echec); });
+            return;
           }
-        }, 8000);
-      });
+          if (!aide.hidden && !echec) return;
+          document.getElementById("me-boot-title").textContent = titre;
+          aide.hidden = false;
+        }
+        function echouer() { proposerRelance("Impossible d’ouvrir MonEcole", true); }
+        window.addEventListener("error", function(event) {
+          var cible = event.target;
+          var programmeAbsent = cible && cible.tagName === "SCRIPT" && cible.src && (cible.type === "module" || cible.id === "vite-legacy-polyfill");
+          var programmeEnPanne = cible === window && String(event.filename || "").indexOf(location.origin + "/") === 0;
+          if (programmeEnPanne && event.error && event.error.name === "SyntaxError") {
+            // Un navigateur intermédiaire refuse exprès le programme moderne, puis Vite charge la version de secours.
+            setTimeout(function() { if (window.__vite_is_modern_browser) echouer(); }, 500);
+          } else if (programmeAbsent || programmeEnPanne) echouer();
+        }, true);
+        // Navigateurs anciens : SystemJS (la version de secours) signale l’échec par une promesse rejetée.
+        window.addEventListener("unhandledrejection", function() { if (window.System) echouer(); });
+        setTimeout(function() { proposerRelance("Le chargement prend plus de temps que prévu", false); }, 15000);
+      })();
       (function() {
         // Téléphones modestes (2 Go de mémoire ou moins, Samsung A10…) : sans flou.
         try { if (navigator.deviceMemory && navigator.deviceMemory <= 2) document.documentElement.classList.add("me-appareil-leger"); } catch (e) {}
-        var version = "v777";
+        var version = "v778";
         try {
           window.__MONECOLE_VERSION__ = version;
           var key = "monecole_last_loaded_version";
@@ -78,7 +78,7 @@
         } catch (error) {}
       })();
     </script>
-    <script type="module" crossorigin src="./assets/index-CMwDrRmr.js"></script>
+    <script type="module" crossorigin src="./assets/index-D28oCTaJ.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/react-D7Xby_k_.js">
     <link rel="modulepreload" crossorigin href="./assets/monecole-monitoring-BMakJST-.js">
     <link rel="modulepreload" crossorigin href="./assets/monecole-system-CMB85NoZ.js">
@@ -89,7 +89,7 @@
     <link rel="modulepreload" crossorigin href="./assets/monecole-offline-BTZfbFbI.js">
     <link rel="modulepreload" crossorigin href="./assets/monecole-administration-W1mCq1gQ.js">
     <link rel="modulepreload" crossorigin href="./assets/monecole-notifications-D-gYr6rJ.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-Bt6fHPY0.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-BixHUvBb.css">
     <script type="module">import.meta.url;import("_").catch(()=>1);(async function*(){})().next();if(location.protocol!="file:"){window.__vite_is_modern_browser=true}</script>
     <script type="module">!function(){if(window.__vite_is_modern_browser)return;console.warn("vite: loading legacy chunks, syntax error above and the same error below should be ignored");var e=document.getElementById("vite-legacy-polyfill"),n=document.createElement("script");n.src=e.src,n.onload=function(){System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))},document.body.appendChild(n)}();</script>
   </head>
@@ -105,16 +105,18 @@
     </noscript>
     <div id="root">
       <main style="min-height:100vh;display:grid;place-items:center;padding:24px;background:#eef2f7;font-family:Arial,sans-serif;color:#0f172a">
-        <section style="width:min(460px,100%);background:#fff;border:1px solid #dbeafe;border-radius:18px;padding:26px;text-align:center;box-shadow:0 18px 55px rgba(15,23,42,.14)">
+        <section aria-live="polite" style="width:min(460px,100%);background:#fff;border:1px solid #dbeafe;border-radius:18px;padding:26px;text-align:center;box-shadow:0 18px 55px rgba(15,23,42,.14)">
           <div style="width:48px;height:48px;margin:0 auto;display:grid;place-items:center;border-radius:14px;background:#1a56db;color:#fff;font-size:14px;font-weight:900">ME</div>
-          <h1 style="font-size:20px;margin:12px 0 6px">Chargement de MonEcole…</h1>
-          <p style="font-size:13px;line-height:1.6;color:#64748b;margin:0 0 16px">Si cet écran reste affiché, nettoyez l’ancienne version enregistrée sur cet appareil.</p>
-          <a href="./reset-cache.html" style="display:inline-block;background:#1a56db;color:#fff;text-decoration:none;border-radius:10px;padding:11px 15px;font-weight:800;font-size:13px">Nettoyer et relancer</a>
+          <h1 id="me-boot-title" style="font-size:20px;margin:12px 0 6px">Chargement de MonEcole…</h1>
+          <div id="me-boot-recovery" hidden>
+            <p style="font-size:13px;line-height:1.6;color:#64748b;margin:0 0 16px">Vérifiez votre connexion Internet et patientez un peu. Si rien ne change, nettoyez l’ancienne version enregistrée sur cet appareil.</p>
+            <a href="./reset-cache.html" style="display:inline-block;background:#1a56db;color:#fff;text-decoration:none;border-radius:10px;padding:11px 15px;font-weight:800;font-size:13px">Nettoyer et relancer</a>
+          </div>
         </section>
       </main>
     </div>
     <script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script>
     <script nomodule crossorigin id="vite-legacy-polyfill" src="./assets/polyfills-legacy-CXq8a8oT.js"></script>
-    <script nomodule crossorigin id="vite-legacy-entry" data-src="./assets/index-legacy-DsGDUo6f.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+    <script nomodule crossorigin id="vite-legacy-entry" data-src="./assets/index-legacy-BYB60xvQ.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
   </body>
 </html>
