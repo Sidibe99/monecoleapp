@@ -1,9 +1,9 @@
 {
-  "version": "v780",
+  "version": "v781",
   "date": "2026-12-26",
-  "note": "Personnel : deux personnes du même nom peuvent être enregistrées (la fiche demande de confirmer), les enseignants sont rangés par cycle, et l’avis sur les matières d’un collègue dit clairement que ce n’est pas un conflit entre classes.",
-  "label": "Personnel par cycle et homonymes",
-  "label_ar": "الطاقم حسب المرحلة والأسماء المتشابهة",
+  "note": "Personnel : choisir « Maître d’une classe » nomme vraiment la personne maître de la classe, même quand la classe n’a encore aucune matière ; ses matières lui reviendront quand elles seront créées. La carte du personnel affiche sa classe.",
+  "label": "Maître d’une classe sans matière",
+  "label_ar": "معلم فصل بلا مواد",
   "scope": "client",
   "client_visible": true,
   "updated_at": "2026-12-26T12:00:00.000Z"
