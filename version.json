@@ -1,10 +1,10 @@
 {
-  "version": "v779",
-  "date": "2026-12-20",
-  "note": "Personnel : la liste en trois groupes, une recherche par nom, téléphone, matière ou classe, et une fiche plus courte ; Matières : chaque matière une seule fois et « Affecter un enseignant » en un clic ; sur téléphone, le choix de l’export des paiements est lisible en entier.",
-  "label": "Personnel et Matières plus clairs",
-  "label_ar": "الطاقم والمواد بشكل أوضح",
+  "version": "v780",
+  "date": "2026-12-26",
+  "note": "Personnel : deux personnes du même nom peuvent être enregistrées (la fiche demande de confirmer), les enseignants sont rangés par cycle, et l’avis sur les matières d’un collègue dit clairement que ce n’est pas un conflit entre classes.",
+  "label": "Personnel par cycle et homonymes",
+  "label_ar": "الطاقم حسب المرحلة والأسماء المتشابهة",
   "scope": "client",
   "client_visible": true,
-  "updated_at": "2026-12-20T22:00:00.000Z"
+  "updated_at": "2026-12-26T12:00:00.000Z"
 }
