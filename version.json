@@ -1,10 +1,10 @@
 {
-  "version": "v784",
-  "date": "2026-12-30",
-  "note": "Quand le maître est malade : la direction le note absent (Personnel → « Marquer absent ») et l’assistant de sa classe fait l’appel de ses cours ce jour-là, avec son propre compte « Assistant » (page Utilisateurs). Ce compte ne sert qu’à l’appel : il ne voit ni les notes, ni les paiements, ni les fiches des élèves. Si le maître revient et refait l’appel, c’est le sien qui compte. Sécurité : les sujets préparés par les professeurs ne sont plus lisibles que par leur auteur, la direction et le censeur.",
-  "label": "Appel par l’assistant et sujets protégés",
-  "label_ar": "تسجيل الحضور من المساعد وحماية مواضيع الأساتذة",
+  "version": "v785",
+  "date": "2027-01-02",
+  "note": "Appel par l’assistant : après « Enregistrer l’appel », l’assistant voit « Appel enregistré à … » juste à côté du bouton. Le maître, de retour, voit dans Présences qui a fait l’appel et à quelle heure. La fiche du Personnel et la création du compte Assistant disent désormais exactement ce que fait ce compte.",
+  "label": "Appel confirmé et signé",
+  "label_ar": "تأكيد الحضور وتوقيعه",
   "scope": "client+supabase",
   "client_visible": true,
-  "updated_at": "2026-12-30T12:00:00.000Z"
+  "updated_at": "2027-01-02T12:00:00.000Z"
 }
