@@ -1,0 +1,1 @@
+async function n({client:e}){const{data:s,error:r}=await e.rpc("monecole_appels_assistant_du_jour");return r?{ok:!1,indisponible:["42883","PGRST202"].includes(String(r.code||"")),error:r}:{ok:!0,cours:Array.isArray(s)?s:[]}}export{n as lireAppelsAssistant};

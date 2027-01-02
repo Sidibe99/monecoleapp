@@ -1,10 +1,10 @@
 {
-  "version": "v781",
-  "date": "2026-12-26",
-  "note": "Personnel : choisir « Maître d’une classe » nomme vraiment la personne maître de la classe, même quand la classe n’a encore aucune matière ; ses matières lui reviendront quand elles seront créées. La carte du personnel affiche sa classe.",
-  "label": "Maître d’une classe sans matière",
-  "label_ar": "معلم فصل بلا مواد",
-  "scope": "client",
+  "version": "v784",
+  "date": "2026-12-30",
+  "note": "Quand le maître est malade : la direction le note absent (Personnel → « Marquer absent ») et l’assistant de sa classe fait l’appel de ses cours ce jour-là, avec son propre compte « Assistant » (page Utilisateurs). Ce compte ne sert qu’à l’appel : il ne voit ni les notes, ni les paiements, ni les fiches des élèves. Si le maître revient et refait l’appel, c’est le sien qui compte. Sécurité : les sujets préparés par les professeurs ne sont plus lisibles que par leur auteur, la direction et le censeur.",
+  "label": "Appel par l’assistant et sujets protégés",
+  "label_ar": "تسجيل الحضور من المساعد وحماية مواضيع الأساتذة",
+  "scope": "client+supabase",
   "client_visible": true,
-  "updated_at": "2026-12-26T12:00:00.000Z"
+  "updated_at": "2026-12-30T12:00:00.000Z"
 }
